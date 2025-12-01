@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+  background: #ffffff;
+  color: #000000;
+  padding: 20px;
+}
+
+body.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+.container {
+  width: 350px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 8px;
+  background: #f4f4f4;
+}
+
+body.dark .container {
+  background: #1e1e1e;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  height: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+#themeToggle {
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  display: flex;
+  align-items: right;
+  justify-content: left;
+
+}
